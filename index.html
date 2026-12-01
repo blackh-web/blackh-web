@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLACK'H | Sitio Oficial</title>
+  <meta name="description" content="Página oficial de Black'H. Escucha mi música, próximos lanzamientos, redes sociales y contacto.">
+
+  <!-- Dominio principal y alternativo -->
+  <link rel="canonical" href="https://blackh.com/">
+  <link rel="alternate" href="https://blackhmusic.com/">
+
+  <!-- Open Graph para compartir en redes -->
+  <meta property="og:title" content="BLACK'H | Música Oficial">
+  <meta property="og:description" content="Escucha lo nuevo de Black'H en todas las plataformas.">
+  <meta property="og:url" content="https://blackh.com/">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Anton, Bebas Neue y Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAVEGACIÓN -->
+  <header class="header">
+    <a href="#inicio" class="logo">BLACK'H</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav" id="navMenu">
+      <a href="#musica" class="nav-link">MÚSICA</a>
+      <a href="#bio" class="nav-link">BIO</a>
+      <a href="#redes" class="nav-link">REDES</a>
+      <a href="#contacto" class="nav-link">CONTACTO</a>
+    </nav>
+  </header>
+
+  <!-- PANTALLA PRINCIPAL (HERO) -->
+  <section id="inicio" class="hero">
+    <!-- assets/img/hero-mobile.jpg y assets/img/hero-desktop.jpg se cargan desde styles.css -->
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">NUEVO LANZAMIENTO DISPONIBLE</p>
+      <h1 class="hero-title">BLACK'H</h1>
+      <a href="#musica" class="btn-primary">ESCUCHA MI MÚSICA</a>
+    </div>
+  </section>
+
+  <!-- SECCIÓN MÚSICA -->
+  <section id="musica" class="section">
+    <div class="container">
+      <h2 class="section-title">MÚSICA</h2>
+      <p class="section-desc">Disponible en todas las plataformas digitales.</p>
+      <div class="music-grid">
+        <!-- Lanzamiento 1 -->
+        <article class="music-card">
+          <div class="cover-wrapper">
+            <img src="assets/img/cover-1.jpg.jpg" alt="Portada Sencillo 1 - Black'H" class="cover-img">
+          </div>
+          <div class="music-info">
+            <span class="release-tag">SENCILLO • 2026</span>
+            <h3 class="track-title">PBM</h3>
+            <div class="platform-links">
+              <a href="https://open.spotify.com/intl-es/album/2t8dkdiGWlyZszvHwJYPSn?si=_BF2wgoZTlycYyezUSHF_A" target="_blank" rel="noopener" class="btn-outline">SPOTIFY</a>
+              <a href="https://www.beatport.com/artist/blackh/801215" target="_blank" rel="noopener" class="btn-outline">beatport</a>
+              <a href="https://youtu.be/aKpW5ByAJAU?si=hnZad7068IJ2KbSn" target="_blank" rel="noopener" class="btn-outline">YOUTUBE</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lanzamiento 2 -->
+        <article class="music-card">
+          <div class="cover-wrapper">
+            <img src="assets/img/cover-2.jpg.jpg" alt="Portada Sencillo 2 - Black'H" class="cover-img">
+          </div>
+          <div class="music-info">
+            <span class="release-tag">EP • 2026</span>
+            <h3 class="track-title">Mindmoney</h3>
+            <div class="platform-links">
+              <a href="https://open.spotify.com/intl-es/album/2thPa4GFwE6YEPPgHt2GFS?si=2hUjcWbiQZm7XZfGnI_9IQ" target="_blank" rel="noopener" class="btn-outline">SPOTIFY</a>
+              <a href="https://www.beatport.com/artist/blackh/801215" target="_blank" rel="noopener" class="btn-outline">beatport</a>
+              <a href="https://youtube.com/playlist?list=OLAK5uy_mR3KYT9ESgQ3e_IEH5wzXCvRwKhls_lfo&si=DIsU9Paxpjdm5Ry8" target="_blank" rel="noopener" class="btn-outline">YOUTUBE</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN BIOGRAFÍA -->
+  <section id="bio" class="section section-alt">
+    <div class="container bio-grid">
+      <div class="bio-image-wrapper">
+        <img src="assets/img/bio-artist.png.png" alt="Black'H retrato" class="bio-img">
+      </div>
+      <div class="bio-text">
+        <span class="subtitle">EL ARTISTA</span>
+        <h2 class="section-title">SOBRE BLACK'H</h2>
+        <p>
+          <strong>Black'H</strong> fusiona sonidos oscuros, atmósferas envolventes y energía de pista. Con una propuesta estética minimalista y directa, construye cada track desde el estudio hasta el club.
+        </p>
+        <p>
+          Explora el catálogo completo en plataformas de streaming y mantente al tanto de las próximas fechas, sets y lanzamientos.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN REDES SOCIALES -->
+  <section id="redes" class="section">
+    <div class="container">
+      <h2 class="section-title">CONECTA</h2>
+      <p class="section-desc">Sigue el proceso, adelantos y contenido exclusivo.</p>
+      <div class="social-grid">
+        <a href="https://www.instagram.com/oficial_blackh/" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          <span>INSTAGRAM</span>
+        </a>
+        <a href="https://www.tiktok.com/@oficial_blackh?lang=es-419" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+          <span>TIKTOK</span>
+        </a>
+        <a href="https://www.youtube.com/@officialblackh6308" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          <span>YOUTUBE</span>
+        </a>
+        <a href="https://open.spotify.com/intl-es/artist/5pf6uIf33Pot6JoA4l1Rl9" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true">
+            <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+          </svg>
+          <span>SPOTIFY</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CONTACTO -->
+  <section id="contacto" class="section section-alt">
+    <div class="container contact-container">
+      <h2 class="section-title">CONTACTO & BOOKING</h2>
+      <p class="section-desc">
+        Para contrataciones, prensa o colaboraciones escribe directamente a
+        <a href="mailto:mangblackh@gmail.com" class="email-link">mangblackh@gmail.com</a>
+      </p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="name">NOMBRE</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre o agencia" required>
+        </div>
+        <div class="form-group">
+          <label for="email">CORREO ELECTRÓNICO</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">ASUNTO</label>
+          <select id="subject" name="subject">
+            <option value="Booking / Shows">Booking / Shows</option>
+            <option value="Colaboración Musical">Colaboración Musical</option>
+            <option value="Prensa / Entrevistas">Prensa / Entrevistas</option>
+            <option value="Otro">Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">MENSAJE</label>
+          <textarea id="message" name="message" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">ENVIAR MENSAJE</button>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 BLACK'H — BLACKH.COM</p>
+      <a href="#inicio" class="back-to-top">VOLVER ARRIBA ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
